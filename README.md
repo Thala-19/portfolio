@@ -1,17 +1,17 @@
-# Meyathala Razditya — Portfolio
+# Meyathala Razditya Portfolio
 
 Personal portfolio combining my CV and project portfolio: AI tools for learning, focus, and accessibility, plus global youth-program leadership with AIESEC.
 
 ## Projects
 
-- **Visora** — AI live assistant for the visually impaired (voice-to-voice pipeline)
-- **Thala's Playground** — React + TypeScript productivity workspace with 20-minute time blocks
-- **IR Tracker** — AIESEC local-committee directory with automated Google Calendar outreach
-- **ProveIt** — AI citation assistant for Google Docs (Gemini API + OpenAlex)
+- **Visora**: AI live assistant for the visually impaired (voice-to-voice pipeline)
+- **Thala's Playground**: React + TypeScript productivity workspace with 20-minute time blocks
+- **IR Tracker**: AIESEC local-committee directory with automated Google Calendar outreach
+- **ProveIt**: AI citation assistant for Google Docs (Gemini API + OpenAlex)
 
 ## Run locally
 
-It's a single static page — just open `index.html` in a browser.
+It's a single static page. Just open `index.html` in a browser.
 
 ## Live site
 
