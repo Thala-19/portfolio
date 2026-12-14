@@ -16,3 +16,4 @@ It's a single static page. Just open `index.html` in a browser.
 ## Live site
 
 Published via GitHub Pages: https://thala-19.github.io/portfolio/
+ 
