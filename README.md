@@ -17,25 +17,6 @@ Live site (published via GitHub Pages): [https://thala-19.github.io/portfolio/](
 
 Project previews and assets included in this repository: `Visora.jpg`, `Thalas_Playground.jpg`, `IR_Tracker.jpg`, `ProveIt.jpg`, `ICICYTA Paper.png`, and `self-image.jpg`. Visit the live site at [https://thala-19.github.io/portfolio/](https://thala-19.github.io/portfolio/) to view the full portfolio.
 
-## Requirements
-
-- A modern web browser (no build tools or external dependencies are required).
-
-## Installation
-
-1. Clone this repository (`https://github.com/Thala-19/portfolio`):
-
-   ```bash
-   git clone https://github.com/Thala-19/portfolio
-   cd portfolio
-   ```
-
-2. No additional installation step is needed — it is a single static page (`index.html`).
-
-## Usage
-
-To run locally, simply open `index.html` in a web browser, or browse the published version directly on GitHub Pages at [https://thala-19.github.io/portfolio/](https://thala-19.github.io/portfolio/).
-
 ## Support
 
 If you find an issue with the portfolio site or links, please open an issue in this GitHub repository.
@@ -46,7 +27,7 @@ Contributions are welcome for minor fixes or typo reports. Feel free to open an 
 
 ## Authors and acknowledgment
 
-- **Thala-19 (Meyathala Razditya)** — Repository creator and maintainer
+**Thala-19 (Meyathala Razditya)**: Repository creator and maintainer
 
 ## License
 
